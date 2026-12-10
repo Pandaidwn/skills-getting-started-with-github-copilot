@@ -142,3 +142,8 @@ footer {
   padding: 20px;
   color: #666;
 }
+
+.participants-section { margin-top: 10px; }
+.participants-list { list-style-type: none; padding-left: 0; margin-top: 6px; }
+.participants-list li { display: flex; justify-content: space-between; align-items: center; padding: 4px 8px; margin-bottom: 4px; background-color: #f4f6f8; border-radius: 4px; }
+.delete-participant { background: none; border: none; color: #c62828; cursor: pointer; font-size: 14px; }
